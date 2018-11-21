@@ -9,5 +9,6 @@ Welcome to the wiki section! Here is a handy map to explore all its contents.
 * use case
   * commands available
   * commands use-case
+  * config file
 * database
   * database structure
