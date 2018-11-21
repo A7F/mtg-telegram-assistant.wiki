@@ -1,4 +1,18 @@
+# installing for pros
+Since you're a pro you shouldn't even read this section which is a veeery slow, step by step guide. However, here is what you're gonna need to run the bot on your machine:
+
+```
+python 3.6
+pip3 linked to python 3.5 or newer
+peewee, scrython, and their dependencies
+telegram-bot
+```
+also because scrython performs HTTP POST/GET requests, you maybe are gonna need `buld-essential`, `libssl-dev`, `libffi-dev` and `python3-dev`.
+
+# installing for us, mere mortals
 ## installing on linux
+
+_(FYI: I reproduced these steps on my server and everything went good, so yea, it should be the same with you... at least, that's what I hope)_
 
 If you already have python 3.6 and git, start from point 3; however, notice that the command on point 2 also installs buld-essential, libssl-dev, libffi-dev and python3-dev so you may need them.
 
@@ -31,3 +45,27 @@ If you already have python 3.6 and git, start from point 3; however, notice that
 5. install bot dependencies with pip
 
 `cd ./mtg-telegram-assistant/config && pip install -r requirements.txt`
+
+6. go back to the bot's main folder
+
+`cd ..`
+
+## Installing on Windows
+
+1. download [python 3.6](https://www.python.org/ftp/python/3.6.0/python-3.6.0-amd64.exe) and install it. Mind to leave the option "add to PATH" checked. It also comes with pip, so you won't need anything else.
+
+2. download and install [git](https://git-scm.com/download/win), add it to PATH as you did before (it should be asked during the installation process).
+
+3. open powershell, move to the folder you want to put the bot. Clone this project using git
+
+`git clone https://github.com/A7F/mtg-telegram-assistant.git`
+
+4. install bot dependencies with pip
+
+`cd ./mtg-telegram-assistant/config`
+
+`pip install -r requirements.txt`
+
+5. go back to the bot's main folder
+
+`cd ..`
