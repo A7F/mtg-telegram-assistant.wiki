@@ -2,7 +2,7 @@ Welcome to the wiki section! Here is a handy map to explore all its contents.
 * home
   * [wiki home](https://github.com/A7F/mtg-telegram-assistant/wiki/Home)
 * installation
-  * install dependencies
+  * [install dependencies](https://github.com/A7F/mtg-telegram-assistant/wiki/Install-dependencies)
   * create the bot
   * set up the bot
   * start the bot
