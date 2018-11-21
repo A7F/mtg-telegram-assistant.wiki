@@ -10,5 +10,6 @@ Welcome to the wiki section! Here is a handy map to explore all its contents.
   * commands available
   * commands use-case
   * config file
+  * update the bot
 * database
   * database structure
