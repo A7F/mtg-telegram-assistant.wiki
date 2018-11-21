@@ -1,0 +1,33 @@
+## installing on linux
+
+If you already have python 3.6 and git, start from point 3; however, notice that the command on point 2 also installs buld-essential, libssl-dev, libffi-dev and python3-dev so you may need them.
+
+1. Let's start with git, which we will use to clone this repo on your machine
+
+`sudo apt-get install git`
+
+2. install python 3.6 and aiohttp dependencies
+
+`sudo apt-get install python3.6 build-essential libssl-dev libffi-dev python3-dev -y`
+
+3. let's clone this repo. Mind that the following command will clone everything inside your current working directory, so if you want a different path, just cd into your favourite folder
+
+`git clone https://github.com/A7F/mtg-telegram-assistant.git`
+
+4. We now need pip for python3. If you started from scratch, move on to step 4-v.
+
+    4. Be careful: if you already have python<3.5, you need to replace it with a newer version! Otherwise, you won't be able to compile aiohttp, resulting an installation failed error. Pip3 installs itself by default in your python3 folder so you won't be able to add a new pip3 inside another python3 folder, pip3 will tell you that in fact it is already installed! Here are some useful commands to check if you're okay:
+
+        `python3 --version`
+
+        `whereis python3`
+
+        `pip3 --version`
+
+    4. let's install pip3.
+
+        `sudo apt-get -y install python3-pip`
+
+5. install bot dependencies with pip
+
+`cd ./mtg-telegram-assistant/config && pip install -r requirements.txt`
