@@ -1,6 +1,6 @@
-# Wiki map
 Welcome to the wiki section! Here is a handy map to explore all its contents. 
-* wiki home
+* home
+  * [wiki home](https://github.com/A7F/mtg-telegram-assistant/wiki/Home)
 * installation
   * install dependencies
   * create the bot
