@@ -7,7 +7,7 @@ pip3 linked to python 3.5 or newer
 peewee, scrython, and their dependencies
 telegram-bot
 ```
-also because scrython performs HTTP POST/GET requests, you maybe are gonna need `buld-essential`, `libssl-dev`, `libffi-dev` and `python3-dev`.
+also because scrython performs HTTP POST/GET requests, you maybe gonna need `buld-essential`, `libssl-dev`, `libffi-dev` and `python3-dev`.
 
 # installing for us, mere mortals
 ## installing on linux
