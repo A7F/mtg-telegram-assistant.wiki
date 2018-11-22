@@ -9,7 +9,7 @@ Welcome to the wiki section! Here is a handy map to explore all its contents.
 * use case
   * [commands available](https://github.com/A7F/mtg-telegram-assistant/wiki/Commands-available)
   * commands use-case
-  * config file
+  * [config file](https://github.com/A7F/mtg-telegram-assistant/wiki/Config-file)
   * update the bot
 * database
   * database structure
