@@ -21,6 +21,7 @@ help - how do I use this bot?
 dci - set your dci number
 name - set your name
 arena - set your Arena nickname
+friendlist - get all arena nicknames from players in your group
 ```
 11. Now add the bot to your telegram MTG group
 12. Go back to BotFather and again, in your bot menu, select `Bot Settings`
