@@ -22,6 +22,10 @@ dci - set your dci number
 name - set your name
 arena - set your Arena nickname
 friendlist - get all arena nicknames from players in your group
+rotation - check which expansion will leave or not
+banlist - get a link to the official WOTC ban list
+status - check MTGA server status
+social - get the links to our socials
 ```
 11. Now add the bot to your telegram MTG group
 12. Go back to BotFather and again, in your bot menu, select `Bot Settings`
