@@ -9,15 +9,35 @@ Very easy stuff here. You're going to edit a file so bring your favourite text e
 the file should now look like this:
 ```
 {
-  "token": "263311274:AFREZgJoyJmfLzxRL6FbqepMw31k-dsMorE",
-  "master": [0],
-  "locale": "EN",
-  "database": {
-    "path": "./bot_database.db",
-    "username": "",
-    "password":""
-  }
+    "token": "112233446:AAHAJyAvqkZw_uIPYaRKjg0rry8svJKmlmY",
+    "cli_mode": true,
+    "group_id": 0,
+    "channel_id": "@yourchannel",
+    "welcome": false,
+    "social": {
+        "twitter": "",
+        "facebook": "",
+        "youtube": "",
+        "twitch": "",
+        "discord": "",
+        "instagram": "",
+        "channel": ""
+    },
+    "master": [
+        178781601
+    ],
+    "locale": "en",
+    "database": {
+        "path": "./bot_database.db"
+    },
+    "rss": {
+        "poll_time": 4600,
+        "post_to": "",
+        "limit": 2,
+        "links": []
+    }
 }
+
 ```
 6. save and exit. Done! If you want to know how to tweak this file to customize your bot even more, take a look here.
 
